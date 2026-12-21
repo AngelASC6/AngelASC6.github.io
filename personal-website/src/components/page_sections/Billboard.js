@@ -76,7 +76,7 @@ export default function Billboard() {
         className="text-lg sm:text-2xl md:text-3xl text-gray-800 opacity-85 font-light tracking-wide"
         id="billboard-subtitle"
       >
-        Senior at RIT | Web Developer | Cloud Enthusiast
+        Graduate from RIT | Web Developer | Cloud Enthusiast
       </span>
       {/* Scroll Down Arrow */}
       <Link

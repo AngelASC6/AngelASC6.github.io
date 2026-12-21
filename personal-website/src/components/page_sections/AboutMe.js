@@ -18,15 +18,15 @@ export default function AboutMe() {
         >
           <div>
             <p className="text-[#393939] text-lg text-center">
-              Hi, I’m Angel — a software engineering student at Rochester
-              Institute of Technology, graduating in May 2026. I’m passionate
+              I’m Angel, a recent software engineering graduate from Rochester
+              Institute of Technology. I’m passionate
               about building things that are both functional and user-friendly,
               whether that’s a polished front-end interface, a well-structured
               API, or a fully deployed cloud application.
               <br />
               <br />
               Professionally, I’ve had the opportunity to work in both corporate
-              and academic settings — developing a full-stack application during
+              and academic settings, developing a full-stack application during
               my summer co-op at RIT, implementing and developing process
               automations at Wegmans, and even applying machine learning at
               JPMorgan Chase. These experiences have taught me not just how to
